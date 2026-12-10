@@ -81,6 +81,9 @@ NAVBAR ↓
   justify-content: flex-end;
   gap: 32px;
   text-decoration: none;
+  align-items: center;
+  letter-spacing: 0.35px;
+  position: relative;
 }
 
 .navbar__links a {
@@ -88,24 +91,30 @@ NAVBAR ↓
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
+margin: 0 24px;
 }
 
-.navbar__links a:hover {
-  text-decoration: underline;
-}
-
-.nav-link::after {
-  content: "";
-  display: block;
+.navbar__links a:not(.navbar__signup) {
   position: relative;
+  display: inline-block;
+}
+
+.navbar__links a:not(.navbar__signup)::after {
+  content: "";
+  position: absolute;
+  left: 0;
   bottom: -6px;
-  height: 2px;
-  background: #243e63;
-  transform: scaleX(1);
-  transition: transform 300ms ease;
-  transition-duration: 0.3s;
-  transition-timing-function: ease;
   width: 100%;
+  height: 2px;
+  background-color: #6415ff;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 300ms ease;
+}
+
+.navbar__links a:not(.navbar__signup):hover::after {
+  transform: scaleX(1);
+  color: #243e63;
 }
 
 .navbar__links .navbar__signup {
@@ -114,6 +123,11 @@ NAVBAR ↓
   background: rgb(100, 21, 255);
   color: white;
   text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.navbar__links .navbar__signup:hover {
+  background-color: rgb(80, 17, 204);
 }
 
 .btn__menu {
