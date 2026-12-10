@@ -2,7 +2,6 @@
 
 * {
   margin: 0;
-  padding: 0;
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
   color: #243e63;
@@ -51,8 +50,8 @@ NAVBAR ↓
   justify-content: space-between;
   align-items: center;
   display: flex;
-  padding-top: 100px;
   font-family: Inter, sans-serif;
+  padding-top: 32px;
 }
 
 .nav__row {
@@ -81,6 +80,7 @@ NAVBAR ↓
   display: flex;
   justify-content: flex-end;
   gap: 32px;
+  text-decoration: none;
 }
 
 .navbar__links a {
@@ -90,17 +90,38 @@ NAVBAR ↓
   font-weight: 600;
 }
 
+.navbar__links a:hover {
+  text-decoration: underline;
+}
+
+.nav-link::after {
+  content: "";
+  display: block;
+  position: relative;
+  bottom: -6px;
+  height: 2px;
+  background: #243e63;
+  transform: scaleX(1);
+  transition: transform 300ms ease;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+  width: 100%;
+}
+
 .navbar__links .navbar__signup {
   padding: 14px 28px;
   border-radius: 999px;
   background: rgb(100, 21, 255);
   color: white;
+  text-decoration: none;
 }
+
 .btn__menu {
   display: none;
   background: transparent;
   border: none;
   transition: all 300ms ease;
+  text-decoration: none;
 }
 
 .btn__menu--svg:hover {
