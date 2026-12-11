@@ -24,10 +24,6 @@ body {
   margin: 0 auto;
 }
 
-.container {
-  padding: 96px 0;
-}
-
 .purple {
   color: #6415ff;
 }
@@ -91,7 +87,7 @@ NAVBAR ↓
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
-margin: 0 24px;
+  margin: 0 24px;
 }
 
 .navbar__links a:not(.navbar__signup) {
@@ -205,10 +201,46 @@ HEADER / ABOUT US ↓
 
 */
 
+.container {
+  padding: 96px 0;
+  margin: 0 auto;
+  max-width: 950px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 950px;
+}
+
+.header {
+  position: relative;
+  box-sizing: border-box;
+  display: block;
+  unicode-bidi: isolate;
+}
+
+.header__description--para {
+  width: 40%;
+  margin-top: 32px;
+  padding: 0;
+  box-sizing: border-box;
+  display: block;
+  unicode-bidi: isolate;
+}
+
+header h1 .purple {
+  display: block;
+}
+
 header .row {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+header h1 {
+  font-size: 36px;
+  text-wrap: wrap;
+  line-height: 1.5;
 }
 
 /* 
@@ -316,19 +348,9 @@ MOBILE RESPONSIVENESS ↓
 
 */
 
-@media (max-width: 1280px) {
-  header .row {
-    align-items: flex-end;
-  }
-}
-
 @media (max-width: 1024px) {
   .btn__menu {
     display: block;
-  }
-  header .row {
-    flex-direction: column;
-    align-items: center;
   }
   footer {
     padding: 80px 32px;
