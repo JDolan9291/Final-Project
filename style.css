@@ -20,7 +20,7 @@ body {
 
 .row__narrow {
   width: 100%;
-  max-width: 1024px;
+  max-width: 1288px;
   margin: 0 auto;
 }
 
@@ -233,14 +233,19 @@ header h1 .purple {
 
 header .row {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  gap: 32px;
+  justify-content: space-between;
 }
 
 header h1 {
   font-size: 36px;
   text-wrap: wrap;
   line-height: 1.5;
+}
+
+.header__img--wrapper {
+width: calc(100% - 40%);
 }
 
 /* 
